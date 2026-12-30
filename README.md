@@ -5,7 +5,7 @@
 
 # Hi, I'm Alessandro
 
-I'm an AI researcher at Humanitas University, where I work on generative models for medicine. I trained as an aeronautical engineer at Politecnico di Milano, then worked on flight simulator graphics and on AI applications at PwC Italia.
+I'm an AI engineer at Humanitas University, where I work on generative models for medicine. I trained as an aeronautical engineer at Politecnico di Milano, then worked on flight simulator graphics at Leonardo Velivoli and on AI applications at PwC Italia.
 
 [Website](https://alessandrobruseghini.github.io/) · [LinkedIn](https://www.linkedin.com/in/alessandro-bruseghini)
 
